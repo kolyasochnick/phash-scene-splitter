@@ -27,6 +27,6 @@ video_scene_splitter/
 │   │   └── HCD.py          
 │   ├── inout/
 │   │   └── reader.py     
-├── main.py                \
+├── main.py          
 ├── .gitignore
 ├── README.md
