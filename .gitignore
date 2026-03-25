@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+data/
+datasets/
+output/
+tmp/
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+.env
